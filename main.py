@@ -22,8 +22,12 @@ thumb above the blue arrow, close enough to feel it —
 and set the phone face-down, like covering a mouth.
 
 You tell yourself tomorrow. Tomorrow you say it clean.
-But the screen dims, and the message stays yours alone,
-unsent, unanswered, still warm in your pocket all day.
+But if you send it, it ends in daylight —
+answered, or not answered, either way an ending.
+
+So you keep it where they are still, somehow, reachable:
+not gone, just one unsent sentence away.
+The screen dims. You leave the thread open.
 """
 
 
